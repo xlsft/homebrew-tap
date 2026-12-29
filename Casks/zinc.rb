@@ -2,13 +2,13 @@
 cask "zinc" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.3.0"
-  sha256 arm:   "461814a1e4aa99cdcf5311a6fec23cbad5813563c0869bd6828315ddb0b9144a",
-         intel: "2477c5511fe2cbb64cc4c949de5e1a3a0119243f3f308ad72e8b79337079b650"
+  version "0.4.0"
+  sha256 arm:   "afb2854d65ad1eae0519d475c585c5522ca06d059ef6dabbbd618ea81819bea5",
+         intel: "3c872351ac579b9b850109f9bfa42adcd65594d61b2f8066c66b3309d466a855"
 
   url "https://github.com/xlsft/zinc/releases/download/v#{version}/zinc_#{version}_darwin_#{arch}.tar.gz"
   name "Zinc"
-  desc "Manage browser versions and launch isolated Chrome and Firefox builds"
+  desc "Manage browser versions, audit web pages and capture screenshots"
   homepage "https://github.com/xlsft/zinc"
 
   depends_on :macos
