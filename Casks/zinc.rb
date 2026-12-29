@@ -2,9 +2,9 @@
 cask "zinc" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.0"
-  sha256 arm:   "afb2854d65ad1eae0519d475c585c5522ca06d059ef6dabbbd618ea81819bea5",
-         intel: "3c872351ac579b9b850109f9bfa42adcd65594d61b2f8066c66b3309d466a855"
+  version "0.4.1"
+  sha256 arm:   "c76ee3f9324d96145df01cd97ee600bbb3bfb4a0d607b836097f6a9d6c9102b5",
+         intel: "b309bdd1c636b5b1cc62941d22c0516fa98d76d73531dd713a693387b5274807"
 
   url "https://github.com/xlsft/zinc/releases/download/v#{version}/zinc_#{version}_darwin_#{arch}.tar.gz"
   name "Zinc"
